@@ -1,0 +1,2 @@
+# Mexagoto
+Cabal.iopr
